@@ -1,14 +1,14 @@
-import barbearia from '../img/barbearia.png'
+import temdetudo from '../img/foto03.png'
 import habit from '../img/habit-tracker.png'
 
 const projetos = [
     {
         id: 1,
-        nome: "Barber Prime",
-        descricao: "Aplicação web desenvolvida para simular o site de uma barbearia moderna, com foco em apresentação de serviços, agendamento e experiência do usuário. O projeto tem como objetivo treinar construção de interfaces responsivas e organização de componentes. Foi desenvolvido utilizando React, JavaScript, CSS e componentização, aplicando conceitos de estado, manipulação de inputs e lógica de interação com o usuário.",
-        link: "https://barber-prime-landing.vercel.app/",
-        imagem: barbearia,
-        repositorio: 'https://github.com/avinicius19/barber-prime-landing'
+        nome: "TemDeTudo",
+        descricao: "E-commerce desenvolvido em React com integração de API para listagem dinâmica de produtos. O projeto conta com carrinho lateral interativo, controle de quantidade de itens, cálculo automático de total, persistência com LocalStorage e interface responsiva. Criado com foco em praticar gerenciamento de estado, componentização e lógica aplicada em aplicações reais.",
+        link: "https://fake-store-api-omega-nine.vercel.app/",
+        imagem: temdetudo,
+        repositorio: 'https://github.com/avinicius19/fake-store-api'
     },
     {
         id: 2,
