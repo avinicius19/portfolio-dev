@@ -1,6 +1,6 @@
 import React from 'react'
 import './Hero.css'
-import Foto from '../img/imagem-perfil.jpeg'
+import FotoPerfil from '../img/fotoperfil.jpeg'
 
 const Hero = () => {
     return (
@@ -23,7 +23,7 @@ const Hero = () => {
             </div>
 
             <div className="hero-img">
-                <img src={Foto} alt="Antonio Costa" />
+                <img src={FotoPerfil} alt="Antonio Costa" />
             </div>
 
         </section>
