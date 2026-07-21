@@ -1,14 +1,14 @@
-import temdetudo from '../img/foto03.png'
+import devpet from '../img/devpet_img.png'
 import cripto from '../img/cripto.png'
 
 const projetos = [
     {
         id: 1,
-        nome: "TemDeTudo",
-        descricao: "E-commerce desenvolvido em React com integração de API para listagem dinâmica de produtos. O projeto conta com carrinho lateral interativo, controle de quantidade de itens, cálculo automático de total, persistência com LocalStorage e interface responsiva. Criado com foco em praticar gerenciamento de estado, componentização e lógica aplicada em aplicações reais.",
-        link: "https://fake-store-api-omega-nine.vercel.app/",
-        imagem: temdetudo,
-        repositorio: 'https://github.com/avinicius19/fake-store-api'
+        nome: "Dev Pet",
+        descricao: "Dev Pet é um e-commerce de produtos para pets desenvolvido com React e JavaScript. O projeto conta com carrinho de compras utilizando Context API, controle de quantidades, cálculo de subtotais e valor total, além de uma interface responsiva construída com Tailwind CSS.",
+        link: "https://dev-petshop-dusky.vercel.app/",
+        imagem: devpet,
+        repositorio: 'https://github.com/avinicius19/dev-petshop'
     },
     {
         id: 2,

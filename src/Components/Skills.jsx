@@ -1,12 +1,13 @@
 import React from 'react'
 import "./Skills.css"
-import { 
-FaHtml5,
-FaCss3Alt,
-FaJs,
-FaReact,
-FaGitAlt,
-FaNodeJs
+import {
+    FaHtml5,
+    FaCss3Alt,
+    FaJs,
+    FaReact,
+    FaGitAlt,
+    FaNodeJs,
+
 } from "react-icons/fa"
 
 
@@ -32,6 +33,8 @@ const Skills = () => {
                     <FaJs />
                     <span>JavaScript</span>
                 </div>
+
+
 
                 <div className="skill">
                     <FaReact />
